@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160d18">
+<title>Oye Gurl — Ek Zaroori Baat 💌</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap');
+:root{--bg:#160d18;--card:#241626;--pink:#ff6f9f;--cream:#fff1e9;--muted:#cbb8c8;--gold:#ffd28a}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 15% 0%,#51223e 0,transparent 38%),radial-gradient(ellipse at 100% 60%,#3a1b38 0,transparent 35%),var(--bg);color:var(--cream);font-family:'DM Sans',sans-serif;min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:34px 34px}
+.wrap{width:min(760px,92%);margin:auto;padding:28px 0 50px;position:relative}
+.top{display:flex;justify-content:space-between;align-items:center;color:#f7b7cd;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:800}
+.pill{border:1px solid #70435f;border-radius:99px;padding:8px 12px;color:#f7c5d6;letter-spacing:1px}
+.hero{text-align:center;padding:48px 8px 26px}
+.eyebrow{color:var(--gold);font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:800}
+h1{font-family:'Playfair Display',serif;font-size:clamp(45px,10vw,80px);line-height:1.02;margin:16px 0;letter-spacing:-2px}
+h1 em{color:var(--pink);font-weight:600}
+.sub{max-width:540px;margin:0 auto;color:var(--muted);font-size:15px;line-height:1.8}
+.stamp{display:inline-block;margin-top:22px;border:1px dashed #b76b8b;color:#ffb5cd;padding:10px 15px;border-radius:10px;transform:rotate(-3deg);font-size:10px;letter-spacing:2px;font-weight:800}
+.panel{background:linear-gradient(145deg,rgba(57,34,58,.96),rgba(35,21,38,.97));border:1px solid #59364f;border-radius:24px;padding:24px;box-shadow:0 22px 70px #0005;margin:18px 0}
+.panel h2{font-family:'Playfair Display',serif;font-size:27px;margin:0 0 8px}
+.hint{color:var(--muted);font-size:13px;line-height:1.7;margin:0 0 19px}
+.roast{background:#311d32;border-left:3px solid var(--pink);padding:13px 15px;border-radius:8px;color:#f4d6e2;font-size:13px;line-height:1.7;margin:17px 0}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.option{appearance:none;text-align:left;background:#2d1d30;border:1px solid #65435c;color:var(--cream);border-radius:15px;padding:15px 14px;cursor:pointer;transition:.2s;min-height:78px;font:inherit;position:relative}
+.option:hover{transform:translateY(-2px);border-color:var(--pink);background:#39223a}
+.option.selected{border:2px solid var(--pink);background:#4a263f;box-shadow:0 0 0 3px #ff6f9f22}
+.option .name{display:block;font-weight:800;font-size:15px;padding-right:20px}
+.option .desc{display:block;color:#cdb9ca;font-size:11px;margin-top:6px;line-height:1.5}
+.option .tick{position:absolute;right:12px;top:12px;color:var(--pink);font-weight:900;opacity:0}
+.option.selected .tick{opacity:1}
+.full{grid-column:1/-1}
+.note{margin-top:15px;color:#c5aabd;font-size:11px;line-height:1.6;text-align:center}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:21px}
+.btn{border:0;border-radius:999px;padding:14px 20px;font-weight:800;font-size:14px;cursor:pointer;transition:.2s}
+.btn-primary{background:var(--pink);color:#291321;box-shadow:0 8px 25px #ff6f9f33;flex:1}
+.btn-primary:hover{transform:translateY(-2px);background:#ff91b4}
+.btn-ghost{background:transparent;color:#f4c8d8;border:1px solid #754a67}
+.btn:disabled{opacity:.4;cursor:not-allowed;transform:none}
+.result{display:none;text-align:center;animation:pop .35s ease}
+.result.show{display:block}
+.result .big{font-size:48px}
+.result h2{font-family:'Playfair Display',serif;font-size:34px;margin:7px 0}
+.result p{color:var(--muted);line-height:1.8;font-size:14px}
+.result .chosen{color:var(--gold);font-weight:800;font-size:20px}
+.footer{text-align:center;color:#8f758b;font-size:11px;line-height:1.9;padding:22px 0}
+.footer strong{color:#d9a6bc}
+.floating{position:fixed;right:18px;bottom:18px;font-size:25px;opacity:.55;animation:float 3s ease-in-out infinite;pointer-events:none}
+@keyframes float{50%{transform:translateY(-12px) rotate(10deg)}}
+@keyframes pop{from{opacity:0;transform:scale(.96) translateY(8px)}to{opacity:1;transform:scale(1) translateY(0)}}
+@media(max-width:520px){.wrap{padding-top:20px}.hero{padding-top:38px}.panel{padding:19px}.options{grid-template-columns:1fr}.full{grid-column:auto}.option{min-height:70px}.top{font-size:9px}.pill{font-size:9px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="top"><span>THE DATE KAAND DEPARTMENT™</span><span class="pill">CONFIDENTIAL · 001</span></div>
+  <header class="hero">
+    <div class="eyebrow">Sun meri baat, 2 minute</div>
+    <h1>HEY <em>GURL.</em> 💀</h1>
+    <p class="sub" style="line-height:1.95">
+      <strong>Haan tu hi, nautanki.</strong><br>
+      Ek toh humara relationship Windows Update ki tarah pending hai.<br>
+      Na properly together, na properly apart.<br>
+      Best friends bolke emotional customer care 24/7 chalu hai.<br>
+      Aur iss sab ke beech mera dimaag phir se ek chutiya idea leke aaya hai.
+    </p>
+    <div class="roast" style="max-width:570px;margin:22px auto 0;text-align:center;font-weight:800;color:#fff1e9;font-size:15px">
+      DATE PE CHALEGI MERE SAATH, YA MAIN AKELA HI APNI BEZZATI KARWANE JAUN?
+    </div>
+    <div class="stamp">DIL SE BOLA HAI · MAZAAK MAT SAMAJH</div>
+  </header>
+
+  <section class="panel">
+    <h2>Relationship ka official audit. 📋</h2>
+    <p class="hint">Latest status report. Prepared by: ek emotionally unemployed aadmi.</p>
+    <div class="roast" style="border-left-color:#ffd28a">
+      <strong>Boyfriend:</strong> Suspended.<br>
+      <strong>Best friend:</strong> Permanent employee.<br>
+      <strong>Romance:</strong> Under investigation.<br>
+      <strong>Commitment:</strong> Server not responding.<br>
+      <strong>Feelings:</strong> 4K mein chal rahi hain.<br>
+      <strong>Self-respect:</strong> Bhai ne uninstall kar diya. 😭
+    </div>
+    <div class="roast">Na properly together, na properly apart. Relationship ka status dekh ke Facebook bhi bole: “Bhai, decide kar le. Main kya karun?” 💀</div>
+    <div class="roast">Breakup hua hai, friendship nahi. Toh dinner toh banta hai, chutiye. Waise bhi hum dono ki bakwaas ka subscription lifetime hai.</div>
+  </section>
+
+  <section class="panel" id="picker">
+    <h2>Chal, date ka venue choose kar. 💅</h2>
+    <p class="hint">Madam, options shortlist kar diye hain. Ab bas ek jagah select karni hai. Planning ka 90% kaam maine kar diya — Nobel Prize kidhar collect karun?</p>
+    <div class="roast">Waise “kahin bhi chalega” bolke phir 47 restaurants reject karne ka option nahi hai. 😭 Soch samajh ke chunna, Your Highness.</div>
+    <div class="roast">Tujhe impress karne ke liye website banayi. Ab tu reject karegi toh domain ka naam depression.com rakh dunga. 💀</div>
+    <div class="roast">Itni complicated toh Murex ki architecture bhi nahi hai. Aur uska documentation bhi mere paas hai, madam.</div>
+    <div class="roast">Please select carefully. Mere bank balance aur mental health — dono limited resources hain. 😂</div>
+    <div class="options" id="options">
+      <button class="option" data-name="Ishara"><span class="tick">✓</span><span class="name">✨ Ishara</span><span class="desc">Thoda classy, thoda fancy. Apni aukaat ko side mein rakh ke.</span></button>
+      <button class="option" data-name="Pa Pa Ya"><span class="tick">✓</span><span class="name">🥢 Pa Pa Ya</span><span class="desc">Pet bharne ka plan. Wallet ka antim sanskaar bonus mein.</span></button>
+      <button class="option" data-name="Yum Yum Cha"><span class="tick">✓</span><span class="name">🥟 Yum Yum Cha</span><span class="desc">Dim sum khayenge. Mere lame jokes pe tum sum up kar lena.</span></button>
+      <button class="option" data-name="Koko (Kamala Mills)"><span class="tick">✓</span><span class="name">🍜 Koko — Kamala Mills</span><span class="desc">Noodles slurp karna allowed. Mujhe judge karna strictly not allowed. (Jhoot.)</span></button>
+      <button class="option" data-name="Pings (Kamala Mills)"><span class="tick">✓</span><span class="name">🥡 Pings — Kamala Mills</span><span class="desc">Food mast, company questionable. Guess who's the questionable one.</span></button>
+      <button class="option" data-name="The Bombay Canteen (Kamala Mills)"><span class="tick">✓</span><span class="name">🇮🇳 The Bombay Canteen</span><span class="desc">Kamala Mills. Desi tadka, fancy bill. Bilkul meri planning jaisa.</span></button>
+      <button class="option" data-name="Demy's Bar + Kitchen (Kamala Mills)"><span class="tick">✓</span><span class="name">🍸 Demy's Bar + Kitchen — Kamala Mills</span><span class="desc">Thoda sophisticated vibe. Main bas kapde pehen ke aa jaunga, baaki acting kar lenge.</span></button>
+      <button class="option" data-name="Other" id="otherOption"><span class="tick">✓</span><span class="name">🤔 Other</span><span class="desc">Madam ke paas apna secret masterplan hai?</span></button>
+    </div>
+    <div id="otherSuggestion" style="display:none;margin-top:13px">
+      <label for="suggestion" style="display:block;color:#f4c8d8;font-size:13px;font-weight:800;margin-bottom:8px">Achha ji, apni jagah suggest karo. 👀</label>
+      <textarea id="suggestion" rows="2" placeholder="Restaurant ya location ka naam likho..." style="width:100%;resize:vertical;background:#2d1d30;border:1px solid #754a67;border-radius:12px;padding:13px;color:#fff1e9;font:inherit;outline:none"></textarea>
+      <div class="note">Bas naam likh de. Google Maps ka viva nahi lena. 😂</div>
+    </div>
+    <div class="note">No pressure, haan. Mana karna ho toh kar sakti hai. Main bas 2–3 business days tak sad songs sununga. 🥲</div>
+    <div class="actions">
+      <button class="btn btn-primary" id="confirm" disabled>Haan chal, book karte hain →</button>
+      <button class="btn btn-ghost" id="reset">Ruk, dimaag laga rahi hoon</button>
+    </div>
+  </section>
+
+  <section class="panel result" id="result" aria-live="polite">
+    <div class="big">AREY WAAH! 🥹💗</div>
+    <div class="eyebrow">Breaking news · Ladki ne haan bol diya?</div>
+    <h2>Waah meri sherni!</h2>
+    <p>Venue selection successful. Tumhari choice hai:</p>
+    <div class="chosen" id="chosen"></div>
+    <p>Ab main actual plan banaunga. Time pe aa jaana — main late hua toh traffic, tum late hui toh “girls' time”, hai na? 😂<br><strong>Chalo, ek yaadgaar date banate hain. Deal?</strong></p>
+    <div class="actions">
+      <button class="btn btn-primary" id="share">Apna decision bhej de 💌</button>
+      <button class="btn btn-ghost" id="change">Arre, venue change karna hai</button>
+    </div>
+    <p class="note" id="shareNote">Share dabao — apna selected venue message mein bhej do.</p>
+  </section>
+
+  <footer class="footer">Website banane mein mehnat lagi hai. Haan bolne mein kitna time lagega, madam? 😭<br>
+  <strong>Terms & conditions:</strong> Ek date. Unlimited bakwaas. Zero boring conversation. ❤️<br>
+  <span style="color:#d7a8bf">PS: Relationship status discussion dinner ke dauraan allowed hai. Waise bhi dono ko chup rehna kab aata hai?</span>
+</footer>
+</main>
+<div class="floating">💌</div>
+<script>
+const options = [...document.querySelectorAll('.option')];
+const confirmBtn = document.getElementById('confirm');
+const picker = document.getElementById('picker');
+const result = document.getElementById('result');
+let selected = '';
+const otherSuggestion = document.getElementById('otherSuggestion');
+const suggestionInput = document.getElementById('suggestion');
+options.forEach(button => button.addEventListener('click', () => {
+  selected = button.dataset.name;
+  options.forEach(item => item.classList.toggle('selected', item === button));
+  const isOther = selected === 'Other';
+  otherSuggestion.style.display = isOther ? 'block' : 'none';
+  confirmBtn.disabled = isOther ? !suggestionInput.value.trim() : false;
+}));
+suggestionInput.addEventListener('input', () => {
+  if (selected === 'Other') confirmBtn.disabled = !suggestionInput.value.trim();
+});
+document.getElementById('reset').addEventListener('click', () => {
+  selected = '';
+  options.forEach(item => item.classList.remove('selected'));
+  otherSuggestion.style.display = 'none';
+  suggestionInput.value = '';
+  confirmBtn.disabled = true;
+});
+confirmBtn.addEventListener('click', () => {
+  if (!selected || (selected === 'Other' && !suggestionInput.value.trim())) return;
+  if (selected === 'Other') selected = 'Other — ' + suggestionInput.value.trim();
+  document.getElementById('chosen').textContent = selected;
+  picker.style.display = 'none';
+  result.classList.add('show');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+});
+document.getElementById('change').addEventListener('click', () => {
+  result.classList.remove('show');
+  picker.style.display = 'block';
+  window.scrollTo({top: picker.offsetTop - 15, behavior: 'smooth'});
+});
+document.getElementById('copyChoice').addEventListener('click', async () => {
+  const message = `Meri date venue choice: ${selected} 💗 Ab planning teri, date pe aana meri responsibility. 😂`;
+  try {
+    await navigator.clipboard.writeText(message);
+    document.getElementById('shareNote').textContent = 'Copied! Ab mujhe WhatsApp ya text kar dena. 💗';
+  } catch (e) {
+    document.getElementById('shareNote').textContent = `Mujhe text kar: ${message}`;
+  }
+});
+</script>
+</body>
+</html>
